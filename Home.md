@@ -1,4 +1,7 @@
 # MonoZenith Wiki
+
+<img src="https://github.com/nickname2002/MonoZenith/blob/main/MonoZenith/bin/Debug/net6.0/Content/Textures/MONOZENITH.png?raw=true" width="600" />
+
 ## Page contents
 1. [What is MonoZenith?](#what-is-monozenith)
 2. [Files & Folders](#what-is-monozenith)
