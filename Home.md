@@ -46,4 +46,5 @@ You can set up MonoZenith for your project in two ways:
 
 ## Usage
 To learn how MonoZenith works, check out the following pages:
-- TODO: Add pages
+1. [Initializing, updating & drawing](https://github.com/nickname2002/MonoZenith/wiki/Initializing,-updating-&-drawing)
+2. [Supporting gameplay components](https://github.com/nickname2002/MonoZenith/wiki/Supporting-gameplay-components)
