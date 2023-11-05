@@ -4,12 +4,6 @@
 2. [Known Issues](#known-issues)
 3. [Maintenance](#maintenance)
 
-## Tilemap Reading
-Reading tilemaps is not built into MonoZenith. However, for reading tilemaps, the framework TiledSharp is recommended. TiledSharp is a versatile library that enables you to work with Tiled Map Editor's map format seamlessly. It allows you to import and use tilemaps in your MonoZenith projects, enhancing your game world's richness and complexity.
-
-### Using TiledSharp
-To learn how to integrate TiledSharp into your MonoZenith project and leverage its features, you can refer to the example provided [here](https://github.com/Temeez/TiledSharp-MonoGame-Example/blob/master/TiledSharp%20MonoGame%20Example/Game1.cs). This example demonstrates the process of reading and utilizing tilemaps effectively, expanding the possibilities for your game design.
-
 ## Known Issues
 While MonoZenith strives for seamless game development, it's essential to be aware of a few known issues:
 
