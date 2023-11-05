@@ -1,8 +1,6 @@
 ## Page Contents
-1. [Tilemap Reading](#tilemap-reading)
-   - [Using TiledSharp](#using-tiledsharp)
-2. [Known Issues](#known-issues)
-3. [Maintenance](#maintenance)
+1. [Known Issues](#known-issues)
+2. [Maintenance](#maintenance)
 
 ## Known Issues
 While MonoZenith strives for seamless game development, it's essential to be aware of a few known issues:
