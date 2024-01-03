@@ -22,6 +22,8 @@ MonoZenith
 ├── Components
 ├─────── Button.cs
 ├─────── Component.cs
+├─────── Slider.cs
+├─────── TextField.cs
 ├── Content
 ├─────── Content.mgcb
 ├─────── Fonts
