@@ -61,7 +61,7 @@ public void Init()
 {
    myImage = LoadImage("Textures/myImage.png");
    mySound = LoadSound("Audio/mySound.wav");
-   myFont = LoadFont("myFont");
+   myFont = LoadFont("myFont", 1);
 }
 ```
 
