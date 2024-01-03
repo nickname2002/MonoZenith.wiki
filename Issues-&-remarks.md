@@ -4,9 +4,6 @@
 
 ## Known Issues
 While MonoZenith strives for seamless game development, it's essential to be aware of a few known issues:
-
-- Only the "pixel.ttf" font can be used due to conversion limitations. We are actively working on resolving this limitation in future updates.
-- Currently, assets need to be placed inside the `Content` folder within the `bin` directory. This is not the intended behavior, and we are committed to addressing this issue in future releases.
 - Particle transparency works optimally with light backdrops. We recognize this limitation and plan to enhance particle transparency with various background types in the future.
 
 ## Maintenance
