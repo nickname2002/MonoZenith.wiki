@@ -12,23 +12,22 @@
 The project is currently in development, and is not yet ready for use in production. New features and bug fixes will be added in the future.
 
 ## Files & folders
-- `bin/Debug/net6/Content` - This folder contains all the assets used in the game.
 - `Components` - This folder contains all the UI components that can be used in a MonoZenith game. 
-- `Content` - This folder contains the MGCB file, which is used to load assets into the game.
+- `Content` - This folder contains all the assets used in the game.
 - `Engine` - This contains all the backend logic for the MonoZenith project.
 - `Game.cs` - This file contains the remainder of the `Game` class, which is the base class for all games created using MonoZenith. All gameplay related logic needs to be implemented in this file.
 
 ````
 MonoZenith
-├── bin
-├─────── Debug
-├─────────── net6
-├─────────────── Content
 ├── Components
 ├─────── Button.cs
 ├─────── Component.cs
 ├── Content
 ├─────── Content.mgcb
+├─────── Fonts
+├──────────── pixel.ttf 
+├─────── Images
+├──────────── monozenith.png
 ├── Engine
 ├─────── Attachment.cs
 ├─────── Engine.cs
