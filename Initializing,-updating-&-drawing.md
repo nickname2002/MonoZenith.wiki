@@ -48,22 +48,77 @@ public void Init()
    SetWindowTitle("My game");     
 }
 ```
-## Loading assets
-Load assets from the `Content` folder using provided methods:
+## Loading Assets
+
+Assets can be loaded through the `DataManager` class. This singleton class efficiently manages the addition and loading of assets such as fonts, textures, and audio files.
+
+### Adding a New Asset
+
+1. **Declare a Public Variable**: Create a public variable for the new asset in the `DataManager` class.
+2. **Initialize the Asset in `LoadData`**: Assign the asset to the variable in the `LoadData` method. This method is called during the initialization of the `DataManager` object within the `Engine` class. 
+
+This ensures that all assets are loaded before the game starts, preventing runtime lag.
+
+### Example
+
+Below is an example of the `DataManager` class:
 
 ```csharp
-Texture2D myImage;
-SoundEffect mySound;
-SpriteFont myFont;
+using Microsoft.Xna.Framework.Graphics;
 
-/* Initialize game vars and load assets. */
-public void Init()
+namespace MonoZenith.Engine.Support
 {
-   myImage = LoadImage("Textures/myImage.png");
-   mySound = LoadSound("Audio/mySound.wav");
-   myFont = LoadFont("myFont", 1);
+    public class DataManager
+    {
+        private readonly Game _game;
+        private static DataManager _instance;
+        
+        // Fonts
+        public SpriteFont ComponentFont;
+        
+        // Textures
+        public Texture2D MonoZenithLogo;
+        
+        // Audio
+
+        // Private constructor to enforce the singleton pattern
+        private DataManager(Game game)
+        {
+            _game = game;
+            LoadData();
+        }
+
+        /// <summary>
+        /// Gets the singleton instance of the DataManager.
+        /// </summary>
+        /// <param name="game">The game instance.</param>
+        /// <returns>The DataManager instance.</returns>
+        public static DataManager GetInstance(Game game)
+        {
+            return _instance ??= new DataManager(game);
+        }
+        
+        /// <summary>
+        /// Loads all game data such as fonts, textures, and audio.
+        /// </summary>
+        private void LoadData()
+        {
+            // Load fonts
+            ComponentFont = _game.LoadFont("Fonts/pixel.ttf", 1);
+            
+            // Load textures
+            MonoZenithLogo = _game.LoadImage("Images/monozenith.png");
+            
+            // Load audio
+        }
+    }
 }
 ```
+
+### Explanation
+
+- Singleton Pattern: The `DataManager` class uses the singleton pattern to ensure only one instance exists, providing a global point of access to the assets.
+- `LoadData` Method: The `LoadData` method is responsible for loading all assets before the game starts. This preloading ensures smooth gameplay without delays.
 
 ## Using assets
 Incorporate assets into your game's logic and rendering:
