@@ -140,7 +140,7 @@ public void Init()
 
 ### Reading Tiles from a Tilemap
 To retrieve individual tiles from a tilemap, you can use the `ReadTileFromMap` method. This method allows you to specify the tile you want by providing its index and tile size. It returns a `Texture2D` representing the specified tile.
-```
+```csharp
 private Texture2D _tile;
 
 public void Init()
