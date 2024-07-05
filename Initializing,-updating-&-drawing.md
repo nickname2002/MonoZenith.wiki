@@ -129,7 +129,7 @@ Tilemaps are a common technique used in game development to efficiently render 2
 
 You can load a tilemap into a `Texture2D` format using the `ReadTileMap` method. This method reads a tilemap image and returns a `Texture2D` representing the entire tilemap.
 
-```
+```csharp
 private Texture2D _tileMap;
 
 public void Init()
@@ -152,7 +152,7 @@ public void Init()
 
 ### Example Usage
 Here's an example of how to use the loaded tilemap and a specific tile in your game:
-```
+```csharp
 public void Draw()
 {
     // Draw an individual tile from the tilemap at position (16, 16)
