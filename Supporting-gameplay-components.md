@@ -50,47 +50,35 @@ public void Draw()
 ```
 
 ## Timers
-Timers are used to execute code after a certain amount of time has passed. The `TimerManager` class is used to manage timers.
-A new timer can be initialized using the `CreateTimer` method. For initialization, the timer needs an index (to identify the timer)
-and a time (in milliseconds) to wait before executing the code. All timers managed by the `TimerManager` class are updated in the `Update` method.
-<br /><br /> 
-A `Delay` object stores the index and delay time of a timer. It can be used to easily create and manage timers. If the 'Delay'
-serves a different purpose, requiring a different name, a new class can be created that inherits from `Delay`.
-```csharp
+Timers are used to execute code after a certain amount of time has passed. `Timer` objects can be used to manage timers. For initialization, the timer requires a time argument (in milliseconds) to wait before executing the code. The timer object can be updated in an `Update` method.
 
+```csharp
 public partial class Game
 {
-    private TimerManager _timerManager;
-    
-    // Delays
-    private Delay _walkAnimationDelay; // (index, delay (ms))
+    private Timer _testTimer;
     
     /* Initialize game vars and load assets. */
     public void Init()
     {
-        _timerManager = new TimerManager();
-        
-        // Delays
-        _walkAnimationDelay = new Delay(0, 1000);
+        _testTimer = new Timer(1000);
     }
 
     /* Update game logic. */
-    public void Update(GameTime gameTime)
+    public void Update(GameTime deltaTime)
     {
-        _timerManager.CreateTimer(_walkAnimationDelay.Index, _walkAnimationDelay.DelayTime);
-        _timerManager.Update(gameTime);
-
-        if (_timerManager.TimerOver(_walkAnimationDelay.Index))
+        _testTimer.Update(deltaTime);
+        
+        if (_testTimer.TimerOver())
         {
-            DebugLog("Timer over! Resetting timer...");
-            _timerManager.ResetTimer(_walkAnimationDelay.Index);
+            Console.WriteLine("Timer over!");
+            _testTimer.ResetTimer();
         }
     }
-
+    
     /* Draw objects/backdrop. */
     public void Draw()
     {
-        
+    
     }
 }
 ```
